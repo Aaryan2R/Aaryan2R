@@ -1,6 +1,6 @@
 # Hey, I'm Aaryan Tibrewal 👋
 
-BCA final year student from Mumbai. I build backend systems, desktop tools, and whatever else seems interesting.
+MCA student at K.J. Somaiya Institute of Management, Mumbai. I build backend systems, desktop tools, and whatever else seems interesting.
 
 I learn best by making things — breaking them, fixing them, and shipping them.
 
@@ -51,8 +51,11 @@ Java · Swing · OOP architecture · cart · billing · payment and delivery flo
 
 ## 🎓 Education
 
+**MCA — Master of Computer Applications**
+K.J. Somaiya Institute of Management, Mumbai · Batch of 2026–28
+
 **BCA — Bachelor of Computer Applications**
-Tilak Maharashtra Vidyapeeth, Pune · Final Year
+Tilak Maharashtra Vidyapeeth, Pune
 
 ---
 
