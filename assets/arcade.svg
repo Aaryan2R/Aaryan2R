@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 200" width="960" height="200" role="img" aria-labelledby="name description">
+  <title id="name">Aaryan Tibrewal · Backend developer and open source maintainer</title>
+  <desc id="description">A handheld console with a command prompt. The orange Morse code spells AT.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" stroke="#233959" stroke-width="1.2" fill="none"/>
+    </pattern>
+    <linearGradient id="shade"><stop stop-color="#0c192d"/><stop stop-color="#0c192d" offset=".53"/><stop stop-color="#0c192d" stop-opacity="0" offset=".79"/></linearGradient>
+    <pattern id="scan" width="5" height="4" patternUnits="userSpaceOnUse">
+      <rect width="5" height="4" fill="#0b223d"/><path d="M0 1h5" stroke="#1a3757" stroke-width=".7"/>
+    </pattern>
+    <g id="key" stroke="#06101e" stroke-width="2">
+      <circle cy="2" r="9.5" fill="#081a32"/><circle r="9" fill="#ff8134"/><path d="M-5-3l3-3" stroke="#ffddb6" stroke-linecap="round"/>
+    </g>
+    <path id="plus" d="M-4 0H4M0-4V4" stroke="#6593bc" stroke-width="1.6"/>
+  </defs>
+  <rect width="960" height="200" fill="#0c192d"/>
+  <rect width="960" height="200" fill="url(#grid)"/>
+  <rect width="960" height="200" fill="url(#shade)"/>
+  <g font-family="monospace" font-weight="bold" font-size="17" letter-spacing="2">
+    <text x="39" y="44" fill="#ff893c">PLAYER 01</text>
+    <text x="166" y="44" fill="#a7c8e6">/ AARYAN2R</text>
+  </g>
+  <text x="35" y="112" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="69" letter-spacing="-2.6" fill="#fff">Aaryan <tspan fill="#61cdff">Tibrewal</tspan></text>
+  <text x="39" y="157" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#e0eeff">Backend developer · Open source maintainer</text>
+  <path fill="#ff8134" d="M0 196h170v4H0z"/><path fill="#61cdff" d="M170 196h118v4H170z"/>
+  <g xmlns:xlink="http://www.w3.org/1999/xlink">
+    <use xlink:href="#plus" x="648" y="48"/><use xlink:href="#plus" x="696" y="168"/>
+    <use xlink:href="#plus" x="912" y="144"/><use xlink:href="#plus" x="864" y="24"/>
+    <path stroke="#246ad1" stroke-width="3" d="M632 84H759 M668 96H759 M812 107H930 M829 119H904 M700 143H768"/>
+    <path stroke="#5dcfff" stroke-width="3" d="M668 84H708 M879 119H897"/>
+    <!-- .-  - -->
+    <path fill="#ff8134" d="M648 126h6v6h-6z M660 126h18v6h-18z M696 126h18v6h-18z"/>
+    <path fill="#60ccff" d="M881 65h6v6h-6z M893 65h6v6h-6z M905 65h6v6h-6z"/>
+    <g transform="translate(796 100) rotate(12)" stroke-linejoin="round">
+      <path d="M-49-72H49L64-58V46L39 72H-44L-58 59V-57Z" fill="#286ac8" stroke="#030c18" stroke-width="6"/>
+      <path d="M49-68L61-56V44L49 41Z" fill="#63ceff"/>
+      <path d="M-54-72H42Q51-72 51-62V42L26 67H-54Q-63 67-63 57V-62Q-63-72-54-72Z" fill="#deedff" stroke="#030c18" stroke-width="5"/>
+      <path d="M-54-67H42" stroke="#fff" stroke-width="3"/>
+      <rect x="-55" y="-59" width="98" height="67" rx="7" fill="#405674" stroke="#0e2036" stroke-width="3"/>
+      <rect x="-48" y="-53" width="84" height="54" rx="3" fill="url(#scan)"/>
+      <path d="M-31-39l17 13-17 13" fill="none" stroke="#5dceff" stroke-width="7" stroke-linejoin="miter"/>
+      <path stroke="#ff8134" stroke-width="6" d="M-8-13H15"/>
+      <circle cx="-34" cy="34" r="20" fill="#b4cae1"/>
+      <path d="M-40 17h12v11h11v12h-11v11h-12V40h-11V28h11Z" fill="#0c1b31"/>
+      <circle cx="-34" cy="34" r="4.5" fill="#405674"/>
+      <use xlink:href="#key" x="13" y="35"/><use xlink:href="#key" x="34" y="25"/>
+      <path stroke="#425672" stroke-linecap="round" stroke-width="5" d="M-21 55l10-2m6 2 10-2"/>
+      <path stroke="#758fac" stroke-width="2.5" d="M19 47l2 9m3-11 2 9m3-11 2 9m3-11 2 9"/>
+    </g>
+  </g>
+</svg>
