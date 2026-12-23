@@ -1,69 +1,40 @@
-# Hey, I'm Aaryan Tibrewal 👋
+![Aaryan Tibrewal · Backend developer and open source maintainer](./assets/arcade.svg)
 
-MCA student at K.J. Somaiya Institute of Management, Mumbai. I build backend systems, desktop tools, and whatever else seems interesting.
+Hey, I’m **Aaryan** 👋 I build backend systems and developer tools in **Python and Java**. I’m an MCA student at K J Somaiya Institute of Management in Mumbai.
 
-I learn best by making things — breaking them, fixing them, and shipping them.
+I’m also the class rep and usually the reason I have to say “Guys, focus.”
 
----
+[LinkedIn](https://www.linkedin.com/in/aaryan-tibrewal/) · [Portfolio](https://aaryantibrewal.html-5.me/) · Open to junior developer roles and internships in Mumbai or remotely.
 
-## 🚀 Projects
+## Start here
 
-**[HomeVault](https://github.com/Aaryan2R/HomeVault)** — Self-hosted home file storage server
-Python · Flask · SQLite · Nginx · mDNS · Windows Installer
-`v1.3.0 stable` · MIT licensed · 2 external contributors · GitHub Actions CI · open source
+**[HomeVault](https://github.com/Aaryan2R/HomeVault)** · Python, Flask, SQLite, Nginx
 
-**[Share Market Analysis](https://github.com/Aaryan2R/ShareMarket---Analysis-)** — Local AI market intelligence for Indian equities
-Python · PyTorch · FinBERT · Yahoo Finance · Local LLM agent with tool-calling
-`v1.0.0` · MIT licensed · runs entirely on your own machine
+I built a file server so my family could share files over Wi-Fi without a cloud account. To save everyone the trouble of remembering an IP address, I gave it a name — `homevault.local`.
 
-**[WaifuChat](https://github.com/Aaryan2R/WaifuChat)** — AI desktop companion with 9 anime personalities
-Java · Swing · Google Gemini API · conversation memory · mouth animation
-`v1.0.0` · configurable via properties file
+It started as my BCA project. I’ve shipped a [Windows installer](https://github.com/Aaryan2R/HomeVault/releases/tag/v1.3.0) and merged two contributors’ work on [automated tests](https://github.com/Aaryan2R/HomeVault/pull/14) and [error pages](https://github.com/Aaryan2R/HomeVault/pull/15).
 
-**[DMart Shopping System](https://github.com/Aaryan2R/DMart-Java-Swing-Shopping-System)** — Java Swing supermarket simulator
-Java · Swing · OOP architecture · cart · billing · payment and delivery flow
+**[ReSPect](https://github.com/Aaryan2R/ReSPect)** · Java 21, TCP, Redis protocol
 
----
+I wrote a key-value server that supports a subset of Redis commands. Each client gets a virtual thread, but one thread executes the commands. When 100 clients incremented the same counter 100 times each, [all 10,000 updates made it through](https://github.com/Aaryan2R/ReSPect/blob/main/docs/project-report.md).
 
-## 🛠️ Tech I work with
+## Other things I’ve built
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
+- **[DeadWood](https://github.com/Aaryan2R/DeadWood)** finds dead code and circular imports without running your Python project. I [tested it on 914 files](https://github.com/Aaryan2R/DeadWood#8-datasets--real-world-benchmarks) across five open source projects, including Flask and HTTPX.
+- **[EcoBridge](https://github.com/atharvashivdikar01-stack/Ecobridge)** lets e-waste collectors record handovers offline and sync them later. I led development on a six-person team and worked on the Android app and FastAPI backend.
+- **[SENTINEL-X](https://github.com/Aaryan2R/SENTINEL-X)** flags unusual network activity and explains what triggered each alert. It examines flow metadata without reading message contents.
 
----
+## Side quests
 
-## 📋 Experience
+**[WaifuChat](https://github.com/Aaryan2R/WaifuChat)** started as a Java Swing project. Now there’s an anime companion on my desktop that remembers our conversations. One personality seemed reasonable. I gave it **nine**.
 
-**Junior Software Developer Intern @ YuvaIntern** *(Feb 2026 – Apr 2026)*
-6 weeks · 144 hours · Remote · NSDC certified
+**AI Morse Interpreter** · In development. My Java app will let you send Morse by sound, tap it out with the spacebar or mouse, or convert typed text into tones. I plan to use Gemini to expand shorthand and suggest complete sentences.
 
----
+<details>
+<summary>Two more experiments and a clue about the banner</summary>
 
-## 🎓 Education
+- [FreshLeaf](https://github.com/Aaryan2R/freshleaf) lets shoppers scan a produce label and ask how to store their vegetables in English, Hindi or Marathi.
+- [Share Market Analysis](https://github.com/Aaryan2R/Ai-ShareMarket_Analysis) pairs Indian stock data with FinBERT headline sentiment and a local language model.
+- The orange dot and dashes next to the console spell `AT` in Morse code.
 
-**MCA — Master of Computer Applications**
-K.J. Somaiya Institute of Management, Mumbai · Batch of 2026–28
-
-**BCA — Bachelor of Computer Applications**
-Tilak Maharashtra Vidyapeeth, Pune
-
----
-
-## 📫 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/aaryan-tibrewal)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://aaryantibrewal.html-5.me)
-
----
-
-*Open to junior developer roles and internships — remote or Mumbai-based.*
+</details>
