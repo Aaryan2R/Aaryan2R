@@ -1,40 +1,53 @@
-![Aaryan Tibrewal · Backend developer and open source maintainer](./assets/arcade.svg)
+<!-- Theme: transit-boarding · Generated for @Aaryan2R -->
 
-Hey, I’m **Aaryan** 👋 I build backend systems and developer tools in **Python and Java**. I’m an MCA student at K J Somaiya Institute of Management in Mumbai.
+<p>
+  <a href="https://aaryantibrewal.html-5.me">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+      <img src="./assets/hero-light.svg" alt="Aaryan2R — Transit & Boarding Pass" width="100%">
+    </picture>
+  </a>
+</p>
 
-I’m also the class rep and usually the reason I have to say “Guys, focus.”
+<p align="center">
+  <a href="https://aaryantibrewal.html-5.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-site-dark.svg"><img src="./assets/btn-site-light.svg" alt="[L1] aaryantibrewal.html-5.me" height="30"></picture></a>&nbsp;<a href="https://freshleaf-sugest.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-freshleaf-dark.svg"><img src="./assets/btn-freshleaf-light.svg" alt="[L2] freshleaf-sugest.vercel.app" height="30"></picture></a>&nbsp;<a href="https://github.com/Aaryan2R/HomeVault/releases/tag/v1.3.0"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-release-dark.svg"><img src="./assets/btn-release-light.svg" alt="[L3] HomeVault v1.3.0" height="30"></picture></a>&nbsp;<a href="https://github.com/Aaryan2R"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg"><img src="./assets/btn-github-light.svg" alt="[L4] @Aaryan2R" height="30"></picture></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/aaryan-tibrewal/) · [Portfolio](https://aaryantibrewal.html-5.me/) · Open to junior developer roles and internships in Mumbai or remotely.
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-work-dark.svg">
+    <img src="./assets/sec-work-light.svg" alt="Platform 01 — Selected Systems" width="100%">
+  </picture>
+</p>
 
-## Start here
+<p>
+  <a href="https://github.com/Aaryan2R/HomeVault"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-homevault-dark.svg"><img src="./assets/card-homevault-light.svg" alt="ST-01 HomeVault" width="49%"></picture></a>&nbsp;<a href="https://github.com/Aaryan2R/ReSPect"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-respect-dark.svg"><img src="./assets/card-respect-light.svg" alt="ST-02 ReSPect" width="49%"></picture></a>
+</p>
+<p>
+  <a href="https://github.com/Aaryan2R/DeadWood"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-deadwood-dark.svg"><img src="./assets/card-deadwood-light.svg" alt="ST-03 DeadWood" width="49%"></picture></a>&nbsp;<a href="https://github.com/Aaryan2R/freshleaf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-freshleaf-dark.svg"><img src="./assets/card-freshleaf-light.svg" alt="ST-04 FreshLeaf" width="49%"></picture></a>
+</p>
 
-**[HomeVault](https://github.com/Aaryan2R/HomeVault)** · Python, Flask, SQLite, Nginx
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-activity-dark.svg">
+    <img src="./assets/sec-activity-light.svg" alt="Platform 02 — Departure Log & Archive" width="100%">
+  </picture>
+</p>
 
-I built a file server so my family could share files over Wi-Fi without a cloud account. To save everyone the trouble of remembering an IP address, I gave it a name — `homevault.local`.
+<!-- After the first run of .github/workflows/snake.yml populates the `output` branch, uncomment below:
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aaryan2R/Aaryan2R/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/Aaryan2R/Aaryan2R/output/github-contribution-grid-snake.svg" alt="Aaryan2R contribution grid snake" width="100%">
+  </picture>
+</p>
+-->
 
-It started as my BCA project. I’ve shipped a [Windows installer](https://github.com/Aaryan2R/HomeVault/releases/tag/v1.3.0) and merged two contributors’ work on [automated tests](https://github.com/Aaryan2R/HomeVault/pull/14) and [error pages](https://github.com/Aaryan2R/HomeVault/pull/15).
+| Station | Line | Project | Notes |
+| --- | --- | --- | --- |
+| `ST-05` | `L5` | **[SENTINEL-X](https://github.com/Aaryan2R/SENTINEL-X)** | Read-only AI cyber threat detection from traffic metadata · Python |
+| `ST-06` | `L6` | **[Ai-ShareMarket_Analysis](https://github.com/Aaryan2R/Ai-ShareMarket_Analysis)** | Local-first Indian equities AI assistant (FinBERT + PyTorch) · `v1.0.0` · `2★` |
+| `ST-07` | `L7` | **[WaifuChat](https://github.com/Aaryan2R/WaifuChat)** | Java Swing AI desktop companion with 9 personalities · `v1.1` · `1★` |
+| `ST-08` | `L8` | **[DMart-Java-Swing-Shopping-System](https://github.com/Aaryan2R/DMart-Java-Swing-Shopping-System)** | OOP supermarket desktop simulator in Java Swing · `v1.0.0` · `2★` |
 
-**[ReSPect](https://github.com/Aaryan2R/ReSPect)** · Java 21, TCP, Redis protocol
-
-I wrote a key-value server that supports a subset of Redis commands. Each client gets a virtual thread, but one thread executes the commands. When 100 clients incremented the same counter 100 times each, [all 10,000 updates made it through](https://github.com/Aaryan2R/ReSPect/blob/main/docs/project-report.md).
-
-## Other things I’ve built
-
-- **[DeadWood](https://github.com/Aaryan2R/DeadWood)** finds dead code and circular imports without running your Python project. I [tested it on 914 files](https://github.com/Aaryan2R/DeadWood#8-datasets--real-world-benchmarks) across five open source projects, including Flask and HTTPX.
-- **[EcoBridge](https://github.com/atharvashivdikar01-stack/Ecobridge)** lets e-waste collectors record handovers offline and sync them later. I led development on a six-person team and worked on the Android app and FastAPI backend.
-- **[SENTINEL-X](https://github.com/Aaryan2R/SENTINEL-X)** flags unusual network activity and explains what triggered each alert. It examines flow metadata without reading message contents.
-
-## Side quests
-
-**[WaifuChat](https://github.com/Aaryan2R/WaifuChat)** started as a Java Swing project. Now there’s an anime companion on my desktop that remembers our conversations. One personality seemed reasonable. I gave it **nine**.
-
-**AI Morse Interpreter** · In development. My Java app will let you send Morse by sound, tap it out with the spacebar or mouse, or convert typed text into tones. I plan to use Gemini to expand shorthand and suggest complete sentences.
-
-<details>
-<summary>Two more experiments and a clue about the banner</summary>
-
-- [FreshLeaf](https://github.com/Aaryan2R/freshleaf) lets shoppers scan a produce label and ask how to store their vegetables in English, Hindi or Marathi.
-- [Share Market Analysis](https://github.com/Aaryan2R/Ai-ShareMarket_Analysis) pairs Indian stock data with FinBERT headline sentiment and a local language model.
-- The orange dot and dashes next to the console spell `AT` in Morse code.
-
-</details>
+<sub>MCA student at K J Somaiya Institute of Management, Mumbai · Open to junior developer roles and internships · [LinkedIn](https://www.linkedin.com/in/aaryan-tibrewal/) · [Portfolio](https://aaryantibrewal.html-5.me)</sub>

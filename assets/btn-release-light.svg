@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="30" viewBox="0 0 172 30" role="img" aria-label="[L3] HomeVault v1.3.0">
+  <path d="M 6 1 H 166 A 5 5 0 0 1 171 6 V 11 A 4 4 0 0 0 171 19 V 24 A 5 5 0 0 1 166 29 H 6 A 5 5 0 0 1 1 24 V 6 A 5 5 0 0 1 6 1 Z" fill="#FFFDF9" stroke="#181B20" stroke-width="1.3"/>
+  <rect x="6" y="5" width="28" height="20" rx="10" fill="#168052"/>
+  <text x="20" y="18.5" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.5" font-weight="800" fill="#FFFFFF">L3</text>
+  <line x1="40" y1="6" x2="40" y2="24" stroke="#D8D0C2" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="2 2"/>
+  <text x="48" y="19" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.2" font-weight="700" fill="#15171A">HomeVault v1.3.0</text>
+  <text x="161" y="19" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="700" fill="#15171A" fill-opacity="0.72">↗</text>
+</svg>

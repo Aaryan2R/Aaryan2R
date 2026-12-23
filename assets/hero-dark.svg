@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="300" viewBox="0 0 846 300" role="img" aria-label="Aaryan2R — Transit &amp; Boarding Pass GitHub Profile">
+  <title>Aaryan2R — Transit &amp; Boarding Pass</title>
+  <defs>
+    <clipPath id="clip-tb-dark">
+      <path d="M 9 1 H 597 A 11 11 0 0 0 619 1 H 837 A 8 8 0 0 1 845 9 V 291 A 8 8 0 0 1 837 299 H 619 A 11 11 0 0 0 597 299 H 9 A 8 8 0 0 1 1 291 V 9 A 8 8 0 0 1 9 1 Z"/>
+    </clipPath>
+    <pattern id="dots-tb-dark" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.7" fill="#242830" fill-opacity="0.45"/>
+    </pattern>
+  </defs>
+  <style>
+    @keyframes led_tb-dark { 0%, 100% { opacity: 1; } 50% { opacity: 0.22; } }
+    .led-tb-dark { animation: led_tb-dark 1.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .led-tb-dark { animation: none !important; } }
+  </style>
+
+  <!-- Clipped Ticket Stock Interior -->
+  <g clip-path="url(#clip-tb-dark)">
+    <rect x="0" y="0" width="608" height="300" fill="#111317"/>
+    <rect x="0" y="44" width="608" height="256" fill="url(#dots-tb-dark)"/>
+    <rect x="608" y="0" width="238" height="300" fill="#14171D"/>
+
+    <!-- Top Boarding Pass Header Band -->
+    <rect x="0" y="0" width="608" height="44" fill="#0D0F13"/>
+    <rect x="608" y="0" width="238" height="44" fill="#0D0F13"/>
+    <rect x="1" y="1" width="607" height="4" fill="#F59E0B"/><rect x="608" y="1" width="237" height="4" fill="#60A5FA"/>
+    <line x1="1" y1="44.5" x2="845" y2="44.5" stroke="#363B46" stroke-width="1.2"/>
+
+    <!-- Left Rail / Airline Emblem & Masthead -->
+    <g transform="translate(22, 14)" fill="#F59E0B" aria-hidden="true">
+      <polygon points="0,8 14,2 10,8 14,14"/>
+      <rect x="16" y="6.5" width="7" height="3" rx="1"/>
+    </g>
+    <text x="52" y="27" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" font-weight="800" letter-spacing="1.1" fill="#F59E0B">AARYAN2R EXPRESS · BOARDING PASS</text>
+    <text x="586" y="27" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#F4F1EA">MUM · KJSIM</text>
+
+    <!-- Right Detachable Stub Header -->
+    <text x="626" y="27" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.2" font-weight="800" letter-spacing="1" fill="#60A5FA">PASSENGER STUB</text>
+    <text x="826" y="27" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.2" font-weight="800" fill="#60A5FA">14</text>
+
+    <!-- Main Left Route Header: DEV -> OSS -->
+    <text x="26" y="64" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="8.5" font-weight="700" letter-spacing="1" fill="#827F78">ORIGIN // MUMBAI</text>
+    <text x="24" y="100" font-family="'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="-0.5" fill="#F4F1EA">DEV</text>
+
+    <!-- Crisp Vector Flight Path & Airplane Icon -->
+    <circle cx="114" cy="86" r="3.5" fill="none" stroke="#F59E0B" stroke-width="1.8"/>
+    <line x1="121" y1="86" x2="152" y2="86" stroke="#262A33" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <path d="M 157 86 L 169 86 L 164 78 L 167 78 L 175 86 L 182 86 C 184 86 184 88 182 88 L 175 88 L 167 96 L 164 96 L 169 88 L 157 88 L 154 91 L 152 91 L 154 87 L 152 83 L 154 83 Z" fill="#F59E0B"/>
+    <line x1="188" y1="86" x2="219" y2="86" stroke="#262A33" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <circle cx="226" cy="86" r="3.5" fill="#F59E0B"/>
+    <text x="170" y="106" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="8.2" font-weight="700" letter-spacing="0.8" fill="#827F78">NON-STOP · 2026</text>
+
+    <text x="242" y="64" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="8.5" font-weight="700" letter-spacing="1" fill="#827F78">DEST // OPEN SOURCE</text>
+    <text x="240" y="100" font-family="'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="-0.5" fill="#F4F1EA">OSS</text>
+
+    <!-- Boarding LED Status Pill & Verified Domain -->
+    <rect x="466" y="56" width="120" height="22" rx="11" fill="#102820" stroke="#34D399" stroke-width="1.1"/>
+    <circle class="led-tb-dark" cx="481" cy="67" r="3.5" fill="#34D399"/>
+    <text x="492" y="70.5" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.5" font-weight="800" letter-spacing="0.8" fill="#34D399">BOARDING</text>
+    <text x="586" y="99" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.8" font-weight="700" fill="#B9B5AC">aaryantibrewal.html-5.me</text>
+
+    <line x1="24" y1="116.5" x2="586" y2="116.5" stroke="#262A33" stroke-width="1"/>
+
+    <!-- Passenger Name & Bio -->
+    <text x="26" y="134" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="8.5" font-weight="700" letter-spacing="1" fill="#827F78">PASSENGER / GITHUB HANDLE</text>
+    <text x="586" y="134" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="8.5" font-weight="700" letter-spacing="0.8" fill="#827F78">AARYAN TIBREWAL</text>
+    <text x="25" y="169" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="31" font-weight="800" letter-spacing="1.2" fill="#F4F1EA">AARYAN2R</text>
+    <rect x="470" y="148" width="116" height="20" rx="3" fill="#0D0F13" stroke="#262A33" stroke-width="1"/>
+    <text x="528" y="161.5" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.2" font-weight="700" fill="#B9B5AC">PY · JAVA · TS</text>
+    <text x="26" y="193" font-family="'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#B9B5AC">MCA First Year @ KJSIM · Mumbai · Backend &amp; Dev Tools</text>
+
+    <!-- 4 Boarding Stat Boxes -->
+    <rect x="24" y="210" width="133" height="72" rx="4" fill="#0D0F13" stroke="#262A33" stroke-width="1.1"/><rect x="25" y="211" width="131" height="3" rx="1" fill="#F59E0B"/><text x="34" y="228" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="8.5" font-weight="700" letter-spacing="0.9" fill="#827F78">GATE</text><text x="34" y="254" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="20" font-weight="800" fill="#F4F1EA">04</text><line x1="32" y1="246.5" x2="149" y2="246.5" stroke="#111317" stroke-opacity="0.55" stroke-width="0.9"/><text x="34" y="272" font-family="'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.6" fill="#B9B5AC">Flagship Systems</text><rect x="167" y="210" width="133" height="72" rx="4" fill="#0D0F13" stroke="#262A33" stroke-width="1.1"/><rect x="168" y="211" width="131" height="3" rx="1" fill="#60A5FA"/><text x="177" y="228" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="8.5" font-weight="700" letter-spacing="0.9" fill="#827F78">SEAT</text><text x="177" y="254" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="20" font-weight="800" fill="#F4F1EA">14A</text><line x1="175" y1="246.5" x2="292" y2="246.5" stroke="#111317" stroke-opacity="0.55" stroke-width="0.9"/><text x="177" y="272" font-family="'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.6" fill="#B9B5AC">14 Public Repos</text><rect x="310" y="210" width="133" height="72" rx="4" fill="#0D0F13" stroke="#262A33" stroke-width="1.1"/><rect x="311" y="211" width="131" height="3" rx="1" fill="#34D399"/><text x="320" y="228" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="8.5" font-weight="700" letter-spacing="0.9" fill="#827F78">CLASS</text><text x="320" y="254" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="20" font-weight="800" fill="#F4F1EA">PY</text><line x1="318" y1="246.5" x2="435" y2="246.5" stroke="#111317" stroke-opacity="0.55" stroke-width="0.9"/><text x="320" y="272" font-family="'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.6" fill="#B9B5AC">Python · Java OSS</text><rect x="453" y="210" width="133" height="72" rx="4" fill="#0D0F13" stroke="#262A33" stroke-width="1.1"/><rect x="454" y="211" width="131" height="3" rx="1" fill="#FB7185"/><text x="463" y="228" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="8.5" font-weight="700" letter-spacing="0.9" fill="#827F78">MILES</text><text x="463" y="254" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="20" font-weight="800" fill="#F4F1EA">06★</text><line x1="461" y1="246.5" x2="578" y2="246.5" stroke="#111317" stroke-opacity="0.55" stroke-width="0.9"/><text x="463" y="272" font-family="'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.6" fill="#B9B5AC">4 Followers · 1 Fork</text>
+
+    <!-- Right Detachable Tear-Off Stub Content (x=608..845) -->
+    <text x="726" y="63" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="8.5" font-weight="700" letter-spacing="1" fill="#827F78">PASSPORT ID · 24×24</text>
+
+    <!-- Framed Passport Pixel Portrait Box -->
+    <rect x="668" y="71" width="116" height="116" rx="4" fill="#181B21" stroke="#363B46" stroke-width="1.4"/>
+    <rect x="674" y="77" width="104" height="104" fill="#111317" stroke="#262A33" stroke-width="0.9"/>
+    <!-- Passport Photo Corner Mount Ticks -->
+    <path d="M 671 82 V 74 H 679" fill="none" stroke="#F59E0B" stroke-width="1.8"/>
+    <path d="M 773 74 H 781 V 82" fill="none" stroke="#F59E0B" stroke-width="1.8"/>
+    <path d="M 671 176 V 184 H 679" fill="none" stroke="#F59E0B" stroke-width="1.8"/>
+    <path d="M 773 184 H 781 V 176" fill="none" stroke="#F59E0B" stroke-width="1.8"/>
+    <g shape-rendering="crispEdges"><path fill="#E3D3A9" d="M678 81h16v4h-16zM710 81h12v4h-12zM726 81h48v4h-48zM678 85h12v4h-12zM706 85h8v4h-8zM730 85h44v4h-44zM678 89h12v4h-12zM702 89h8v4h-8zM738 89h36v4h-36zM678 93h12v4h-12zM742 93h16v4h-16zM766 93h8v4h-8zM678 97h12v4h-12zM698 97h8v4h-8zM746 97h20v4h-20zM678 101h12v4h-12zM698 101h4v4h-4zM746 101h4v4h-4zM762 101h4v4h-4zM678 105h12v4h-12zM698 105h4v4h-4zM746 105h8v4h-8zM678 109h12v4h-12zM694 109h8v4h-8zM746 109h16v4h-16zM678 113h8v4h-8zM694 113h8v4h-8zM746 113h20v4h-20zM678 117h12v4h-12zM694 117h8v4h-8zM746 117h4v4h-4zM758 117h8v4h-8zM678 121h24v4h-24zM738 121h4v4h-4zM746 121h4v4h-4zM678 125h24v4h-24zM742 125h12v4h-12zM678 129h12v4h-12zM694 129h4v4h-4zM754 129h8v4h-8zM770 129h4v4h-4zM678 133h8v4h-8zM690 133h4v4h-4zM762 133h4v4h-4zM770 133h4v4h-4zM678 137h4v4h-4zM678 141h4v4h-4zM726 141h4v4h-4zM766 141h8v4h-8zM678 145h4v4h-4zM766 145h4v4h-4zM678 149h4v4h-4zM766 149h4v4h-4zM678 153h4v4h-4zM766 153h4v4h-4zM678 157h8v4h-8zM678 161h4v4h-4zM770 161h4v4h-4zM770 165h4v4h-4zM678 169h4v4h-4zM770 169h4v4h-4zM678 173h4v4h-4zM770 173h4v4h-4z"/><path fill="#E3D5AA" d="M694 81h16v4h-16zM690 85h16v4h-16zM690 89h12v4h-12zM690 93h12v4h-12zM758 93h8v4h-8zM690 97h8v4h-8zM742 97h4v4h-4zM766 97h8v4h-8zM690 101h8v4h-8zM750 101h12v4h-12zM766 101h8v4h-8zM690 105h8v4h-8zM754 105h20v4h-20zM690 109h4v4h-4zM762 109h12v4h-12zM686 113h8v4h-8zM742 113h4v4h-4zM766 113h8v4h-8zM690 117h4v4h-4zM742 117h4v4h-4zM750 117h8v4h-8zM766 117h8v4h-8zM742 121h4v4h-4zM750 121h24v4h-24zM754 125h20v4h-20zM690 129h4v4h-4zM698 129h4v4h-4zM762 129h8v4h-8zM686 133h4v4h-4zM766 133h4v4h-4zM682 137h4v4h-4zM766 137h8v4h-8zM682 141h4v4h-4zM682 145h4v4h-4zM770 145h4v4h-4zM682 149h4v4h-4zM770 149h4v4h-4zM682 153h4v4h-4zM770 153h4v4h-4zM770 157h4v4h-4zM678 165h4v4h-4z"/><path fill="#F6E5C0" d="M722 81h4v4h-4zM702 93h4v4h-4z"/><path fill="#AAA393" d="M714 85h4v4h-4zM726 85h4v4h-4zM702 101h4v4h-4zM738 117h4v4h-4zM702 125h4v4h-4zM702 129h4v4h-4zM714 129h4v4h-4zM750 129h4v4h-4zM714 133h4v4h-4zM726 133h4v4h-4zM686 137h4v4h-4zM726 137h4v4h-4zM714 141h4v4h-4zM722 141h4v4h-4zM714 145h4v4h-4zM722 145h8v4h-8zM722 149h8v4h-8zM722 153h4v4h-4zM722 157h4v4h-4zM682 161h4v4h-4zM722 161h4v4h-4zM766 161h4v4h-4z"/><path fill="#C4B99A" d="M718 85h4v4h-4zM702 117h4v4h-4zM762 137h4v4h-4zM766 157h4v4h-4z"/><path fill="#9C8E73" d="M722 85h4v4h-4zM738 93h4v4h-4zM734 101h4v4h-4zM702 113h4v4h-4zM738 113h4v4h-4zM702 121h4v4h-4zM738 125h4v4h-4zM746 129h4v4h-4zM694 133h4v4h-4zM758 133h4v4h-4zM762 141h4v4h-4zM682 165h4v4h-4zM766 165h4v4h-4z"/><path fill="#4A362A" d="M710 89h4v4h-4zM718 89h4v4h-4zM726 89h8v4h-8zM706 97h4v4h-4zM726 97h4v4h-4zM734 97h4v4h-4zM722 105h4v4h-4zM742 105h4v4h-4zM726 109h4v4h-4zM718 117h4v4h-4zM714 121h8v4h-8zM714 125h4v4h-4zM730 125h8v4h-8zM690 137h4v4h-4zM686 157h4v4h-4z"/><path fill="#262327" d="M714 89h4v4h-4zM722 89h4v4h-4zM710 93h12v4h-12zM726 93h12v4h-12zM710 97h16v4h-16zM738 97h4v4h-4zM706 101h16v4h-16zM738 101h4v4h-4zM706 105h16v4h-16zM738 105h4v4h-4zM706 109h20v4h-20zM730 109h4v4h-4zM706 113h16v4h-16zM706 117h12v4h-12zM706 121h8v4h-8zM706 125h8v4h-8zM718 125h12v4h-12zM706 129h4v4h-4zM722 129h4v4h-4zM734 129h8v4h-8zM702 133h12v4h-12zM734 133h8v4h-8zM694 137h20v4h-20zM730 137h8v4h-8zM758 137h4v4h-4zM690 141h4v4h-4zM702 141h12v4h-12zM730 141h4v4h-4zM758 141h4v4h-4zM690 145h4v4h-4zM706 145h8v4h-8zM730 145h4v4h-4zM754 145h8v4h-8zM690 149h4v4h-4zM698 149h4v4h-4zM706 149h8v4h-8zM730 149h4v4h-4zM742 149h4v4h-4zM750 149h12v4h-12zM690 153h12v4h-12zM710 153h4v4h-4zM730 153h4v4h-4zM746 153h20v4h-20zM690 157h12v4h-12zM710 157h4v4h-4zM730 157h36v4h-36zM686 161h16v4h-16zM710 161h4v4h-4zM726 161h40v4h-40zM686 165h20v4h-20zM710 165h8v4h-8zM726 165h40v4h-40zM686 169h32v4h-32zM726 169h40v4h-40zM686 173h36v4h-36zM726 173h40v4h-40z"/><path fill="#936B52" d="M734 89h4v4h-4zM706 93h4v4h-4zM730 97h4v4h-4zM742 101h4v4h-4zM726 105h8v4h-8zM734 109h4v4h-4zM722 113h8v4h-8zM734 113h4v4h-4zM722 117h8v4h-8zM722 121h4v4h-4zM734 121h4v4h-4zM766 169h4v4h-4z"/><path fill="#614836" d="M722 93h4v4h-4zM722 101h4v4h-4zM734 105h4v4h-4zM738 109h4v4h-4zM730 113h4v4h-4zM730 117h8v4h-8zM710 129h4v4h-4zM718 129h4v4h-4zM698 133h4v4h-4z"/><path fill="#E19468" d="M726 101h8v4h-8z"/><path fill="#5A5656" d="M702 105h4v4h-4zM702 109h4v4h-4zM742 109h4v4h-4zM726 129h8v4h-8zM742 129h4v4h-4zM718 133h8v4h-8zM730 133h4v4h-4zM754 133h4v4h-4zM714 137h4v4h-4zM722 137h4v4h-4zM742 137h4v4h-4zM686 141h4v4h-4zM718 141h4v4h-4zM738 141h8v4h-8zM686 145h4v4h-4zM718 145h4v4h-4zM738 145h4v4h-4zM762 145h4v4h-4zM686 149h4v4h-4zM702 149h4v4h-4zM714 149h8v4h-8zM762 149h4v4h-4zM686 153h4v4h-4zM702 153h4v4h-4zM714 153h8v4h-8zM726 153h4v4h-4zM718 157h4v4h-4zM726 157h4v4h-4zM718 161h4v4h-4zM722 165h4v4h-4zM682 169h4v4h-4zM682 173h4v4h-4zM766 173h4v4h-4z"/><path fill="#89553B" d="M726 121h8v4h-8z"/><path fill="#383744" d="M742 133h8v4h-8zM718 137h4v4h-4zM738 137h4v4h-4zM750 137h8v4h-8zM694 141h8v4h-8zM734 141h4v4h-4zM746 141h12v4h-12zM694 145h12v4h-12zM742 145h12v4h-12zM694 149h4v4h-4zM738 149h4v4h-4zM746 149h4v4h-4zM706 153h4v4h-4zM734 153h12v4h-12zM702 157h8v4h-8zM714 157h4v4h-4zM702 161h8v4h-8zM714 161h4v4h-4zM706 165h4v4h-4zM718 165h4v4h-4zM718 169h8v4h-8zM722 173h4v4h-4z"/><path fill="#413E4E" d="M750 133h4v4h-4zM734 145h4v4h-4zM734 149h4v4h-4z"/><path fill="#3F414B" d="M746 137h4v4h-4z"/></g>
+    <!-- Calm Boarding Status LED on Passport Badge -->
+    <circle class="led-tb-dark" cx="772" cy="83" r="3" fill="#34D399"/>
+
+    <!-- Stub Mini Route & Sequence -->
+    <text x="628" y="206" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.2" font-weight="800" fill="#F4F1EA">DEV → OSS</text>
+    <text x="824" y="206" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.5" font-weight="700" fill="#F59E0B">SEQ 014</text>
+    <line x1="628" y1="214.5" x2="824" y2="214.5" stroke="#262A33" stroke-width="1" stroke-dasharray="3 2"/>
+
+    <!-- Sharp Vector Barcode Strip -->
+    <rect x="624" y="220" width="204" height="46" rx="3" fill="#181B21" stroke="#262A33" stroke-width="0.9"/>
+    <path fill="#F4F1EA" shape-rendering="crispEdges" d="M629 224h3v38h-3zM633 224h2v38h-2zM637 224h1v38h-1zM641 224h1v38h-1zM644 224h2v38h-2zM649 224h1v38h-1zM651 224h2v38h-2zM655 224h3v38h-3zM660 224h1v38h-1zM663 224h3v38h-3zM667 224h1v38h-1zM670 224h3v38h-3zM674 224h2v38h-2zM677 224h3v38h-3zM682 224h1v38h-1zM685 224h2v38h-2zM688 224h3v38h-3zM693 224h2v38h-2zM696 224h1v38h-1zM700 224h2v38h-2zM704 224h3v38h-3zM708 224h1v38h-1zM711 224h2v38h-2zM714 224h3v38h-3zM719 224h1v38h-1zM722 224h3v38h-3zM726 224h2v38h-2zM730 224h1v38h-1zM734 224h1v38h-1zM736 224h2v38h-2zM741 224h2v38h-2zM744 224h3v38h-3zM749 224h1v38h-1zM752 224h1v38h-1zM756 224h2v38h-2zM759 224h2v38h-2zM763 224h3v38h-3zM767 224h2v38h-2zM770 224h1v38h-1zM774 224h2v38h-2zM778 224h1v38h-1zM782 224h2v38h-2zM785 224h2v38h-2zM789 224h3v38h-3zM793 224h1v38h-1zM796 224h3v38h-3zM801 224h1v38h-1zM804 224h2v38h-2zM807 224h3v38h-3zM812 224h1v38h-1zM815 224h2v38h-2zM820 224h1v38h-1z"/>
+    <text x="726" y="281" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="8.5" font-weight="700" letter-spacing="1.2" fill="#827F78">MUM · 2026 · AARYAN2R</text>
+
+    <!-- Vertical Dashed Perforation Line -->
+    <line x1="608" y1="15" x2="608" y2="285" stroke="#262A33" stroke-width="1.6" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- Crisp Outer Notched Ticket Border -->
+  <path d="M 9 1 H 597 A 11 11 0 0 0 619 1 H 837 A 8 8 0 0 1 845 9 V 291 A 8 8 0 0 1 837 299 H 619 A 11 11 0 0 0 597 299 H 9 A 8 8 0 0 1 1 291 V 9 A 8 8 0 0 1 9 1 Z" fill="none" stroke="#363B46" stroke-width="1.5"/>
+</svg>
