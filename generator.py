@@ -365,7 +365,7 @@ def build_hero(
     <rect x="466" y="56" width="120" height="22" rx="11" fill="{status_bg}" stroke="{status_stroke}" stroke-width="1.1"/>
     <circle class="led-{uid}" cx="481" cy="67" r="3.5" fill="{led_color}"/>
     <text x="492" y="70.5" font-family="{FONT_MONO}" font-size="9.5" font-weight="800" letter-spacing="0.8" fill="{status_fg}">BOARDING</text>
-    <text x="586" y="99" text-anchor="end" font-family="{FONT_MONO}" font-size="9.8" font-weight="700" fill="{p["sub"]}">aaryantibrewal.html-5.me</text>
+    <text x="586" y="99" text-anchor="end" font-family="{FONT_MONO}" font-size="9.8" font-weight="700" fill="{p["sub"]}">aaryantibrewal.dev</text>
 
     <line x1="24" y1="116.5" x2="586" y2="116.5" stroke="{p["borderSoft"]}" stroke-width="1"/>
 
@@ -557,7 +557,7 @@ def main() -> None:
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     buttons = [
-        ("site", "L1", "aaryantibrewal.html-5.me", "accent", True),
+        ("site", "L1", "aaryantibrewal.dev", "accent", True),
         ("freshleaf", "L2", "freshleaf-sugest.vercel.app", "secondary", False),
         ("release", "L3", "HomeVault v1.3.0", "tertiary", False),
         ("github", "L4", "@Aaryan2R", "highlight", False),

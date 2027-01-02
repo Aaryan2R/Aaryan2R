@@ -57,7 +57,7 @@
     <rect x="466" y="56" width="120" height="22" rx="11" fill="#102820" stroke="#34D399" stroke-width="1.1"/>
     <circle class="led-tb-dark" cx="481" cy="67" r="3.5" fill="#34D399"/>
     <text x="492" y="70.5" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.5" font-weight="800" letter-spacing="0.8" fill="#34D399">BOARDING</text>
-    <text x="586" y="99" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.8" font-weight="700" fill="#B9B5AC">aaryantibrewal.html-5.me</text>
+    <text x="586" y="99" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.8" font-weight="700" fill="#B9B5AC">aaryantibrewal.dev</text>
 
     <line x1="24" y1="116.5" x2="586" y2="116.5" stroke="#262A33" stroke-width="1"/>
 
